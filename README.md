@@ -33,3 +33,8 @@ MIT
   —— 这是作者的推广（AFF）链接：通过它购买，作者可能获得佣金，你的购买价格不变。不想用推广链接，可自行搜索 RackNerd 官网购买。
 
 仓库地址：https://github.com/tvppscom/muse-rank-checker
+
+## 2026-12-31 更新
+
+- 精确域名匹配、验证码/限流识别、百度跳转链接提示和结构化结果。
+- 新增离线自检：`python3 tests/test_offline.py`（不联网）。
